@@ -1,0 +1,746 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
+
+body {
+    background-color: #253640;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+    position: fixed;
+    width: 100vw;
+    background-color: #18252F;
+    z-index: 10;
+}
+
+section {
+    min-height: 84vh;
+}
+
+
+.logo-braviel {
+    width: 220px;
+    height: 42px;
+}
+
+.naveg-page ul {
+    display: flex;
+    gap: 45px;
+
+}
+
+.naveg-page ul li {
+    list-style: none;
+}
+
+.naveg-page li a {
+    text-decoration: none;
+    color: white;
+    text-transform: uppercase;
+    font-size: 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.pagina-inicial  {
+    margin-top: 80px;
+}
+
+.pagina-inicial .texto-principal {
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 110px;
+    background-image: url("../img/imagem-fundo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.pagina-inicial .texto-principal p {
+    margin-top: 40px;
+    font-size: 22px;
+}
+
+.pagina-inicial .texto-principal .btn-orcamento {
+    margin-top: 20px;
+    cursor: pointer;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 8px;
+}
+
+.pagina-inicial .btn-orcamento a {
+    font-size: 17px;
+    text-decoration: none;
+    color: black;
+    user-select: none;
+}
+
+.pagina-inicial .beneficios-sistema h2 {
+    text-align: center;
+    margin-top: 35px;
+    font-weight: 400;
+}
+
+.pagina-inicial .lista-beneficios {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+    gap: 40px;
+}
+
+.pagina-inicial .lista-beneficios article {
+    max-width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    color: #253640;
+}
+
+.pagina-inicial .lista-beneficios .icon-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.pagina-inicial .lista-beneficios .icon-title svg {
+    font-size: 25px;
+}
+
+.pagina-inicial .lista-beneficios article p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.pagina-sobre .texto-sobre {
+    padding: 0 150px;
+    margin-top: 40px;
+}
+
+.pagina-sobre h2 {
+    font-size: 40px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    margin-top: 100px;
+    max-width: 600px;
+}
+
+.pagina-sobre .texto-sobre p {
+    max-width: 600px;
+    margin-bottom: 70px;
+    font-size: 19px;
+}
+
+.pagina-sobre .visao-geral {
+    background-color: #18252F;
+    display: flex;
+    padding: 40px 90px;
+    width: 100%;
+    justify-content: center;
+}
+
+.pagina-sobre .visao-geral article {
+    border-right: solid 1px white;
+    padding: 0 50px;
+    font-size: 17px;
+    width: 40%;
+}
+
+.pagina-sobre .visao-geral article:last-child {
+    border-right: none;
+}
+
+.pagina-sobre .visao-geral svg {
+    color: #929BA4;
+    padding-right: 20px;
+    font-size: 34px;
+}
+
+.pagina-sobre .visao-geral article h3 {
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.pagina-sobre .visao-geral .lista-valores li {
+    list-style: none;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.pagina-sobre .visao-geral .check {
+    font-size: 18px;
+    padding-right: 0;
+}
+
+.pagina-sobre .motivo-escolha {
+    padding: 20px 150px 80px 150px;
+    width: 100vw;
+    display: flex;
+    gap: 70px;
+    margin-top: 55px;
+}
+
+.pagina-sobre .text-escolha {
+    width: 50%;
+}
+
+.pagina-sobre .text-escolha h3 {
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 28px;
+}
+
+.pagina-sobre .text-escolha p {
+    font-size: 20px;
+}
+
+.pagina-sobre .benefios-escolha {
+    max-width: 50%;
+}
+
+.pagina-sobre .benefios-escolha ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    max-width: 100%;
+    border-left: 1px solid white;
+}
+
+.pagina-sobre .benefios-escolha li {
+    list-style: none;
+    display: flex;
+    align-items: top;
+    gap: 20px;
+    max-width: 240px;
+}
+
+.pagina-sobre .benefios-escolha svg {
+    font-size: 30px;
+    color: #4B80AD;
+    align-self: center;
+}
+
+.pagina-sobre .benefios-escolha h3 {
+    font-size: 19px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.pagina-sobre .benefios-escolha p {
+    font-size: 17px;
+}
+
+
+
+
+.projeto {
+    padding: 0 150px;
+}
+
+.projeto .apresentacao-projeto {
+    height: 50vh;
+    display: flex;
+    margin-top: 70px;
+}
+
+
+.projeto .descricao-projeto {
+    width: 45%;
+}
+
+.projeto .descricao-projeto h3 {
+    text-transform: uppercase;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.projeto .descricao-projeto p {
+    font-size: 21px;
+}
+
+.projeto .img-projeto {
+    width: 500px;
+    height: 400px;
+    margin-left: 110px;
+}
+
+.projeto .entrega-sistema {
+    border-top: 1px solid white;
+    border-radius: 5px;
+    margin-top: 105px;
+}
+
+.projeto .entrega-sistema h2 {
+    text-align: center;
+    font-size: 30px;
+    margin: 60px 0;
+}
+
+.projeto .entrega-sistema ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    padding: 0 90px;
+    justify-content: center;
+}
+
+.projeto .entrega-sistema li {
+    list-style: none;
+    background: linear-gradient(135deg,
+            #16232D 0%,
+            #0F1A22 100%);
+    border: 1px solid rgba(77, 166, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    color: oklch(87.2% 0.007 219.6);
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 19px;
+    max-width: 220px;
+    height: 282px;
+}
+
+.projeto .entrega-sistema li h4 {
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.projeto .entrega-sistema li svg {
+    font-size: 38px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.projeto .aprofundamento-projeto {
+    margin-top: 100px;
+    display: grid;
+    grid-template-areas:
+        'descricao descricao negocio'
+        'grafico grafico grafico'
+    ;
+    gap: 30px;
+}
+
+.projeto .descricao-funcionamento {
+    grid-area: descricao;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-radius: 7px;
+    background: linear-gradient(135deg,
+            #16232D 0%,
+            #0F1A22 100%);
+    border: 1px solid rgba(77, 166, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    color: oklch(87.2% 0.007 219.6)2F;
+}
+
+.projeto .aprofundamento-projeto h3 {
+    font-size: 21px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.projeto .aprofundamento-projeto p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.projeto .aprofundamento-projeto li {
+    list-style: none;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.projeto .descricao-funcionamento svg {
+    color: #4B80AD;
+    margin-right: 3px;
+    font-size: 19px;
+}
+
+.projeto .descricao-funcionamento li:nth-last-child {
+    margin-bottom: 0;
+}
+
+.projeto .descricao-funcionamento img {
+    width: 400px;
+}
+
+.projeto .tipo-negocio {
+    grid-area: negocio;
+    border-radius: 7px;
+    background: linear-gradient(135deg,
+            #16232D 0%,
+            #0F1A22 100%);
+    border: 1px solid rgba(77, 166, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    padding: 20px;
+}
+
+.projeto .tipo-negocio li {
+    font-size: 16px;
+}
+
+.projeto .tipo-negocio svg {
+    color: #4B80AD;
+    margin-right: 3px;
+    font-size: 19px;
+}
+
+
+
+
+.projeto .grafico-explicacao {
+    grid-area: grafico;
+    display: flex;
+    border-radius: 7px;
+    background: linear-gradient(135deg,
+            #16232D 0%,
+            #0F1A22 100%);
+    border: 1px solid rgba(77, 166, 255, 0.15);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    color: oklch(87.2% 0.007 219.6);
+    padding: 40px 60px;
+}
+
+.projeto .grafico-explicacao .texto-grafico {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.projeto .grafico-explicacao .lista-benef-grafico {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 50px;
+}
+
+.projeto .grafico-explicacao .lista-benef-grafico li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.projeto .grafico-explicacao .lista-benef-grafico svg {
+    font-size: 25px;
+    color: #4B80AD;
+    margin-right: 10px;
+}
+
+.projeto .grafico-explicacao .lista-benef-grafico h4 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.projeto .grafico-explicacao .lista-benef-grafico p {
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+.projeto .grafico-explicacao img {
+    width: 42%;
+    border-radius: 7px;
+    margin: 20px;
+    border: 2px solid oklch(37.2% 0.044 257.287);
+}
+
+
+
+
+.braviel-caminhoes .texto-caminhoes {
+    position: relative;
+    margin-top: 150px;
+    padding: 100px 150px;
+    background-image: url("../img/background-caminhao.png");
+    background-size: cover;
+
+}
+
+.braviel-caminhoes .texto-caminhoes h2 {
+    font-size: 38px;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+.braviel-caminhoes .texto-caminhoes h3 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-top: 20px;
+    width: 45%;
+}
+
+.braviel-caminhoes .texto-caminhoes p {
+    font-size: 19px;
+    margin-top: 35px;
+    width: 45%;
+}
+
+.braviel-caminhoes .texto-caminhoes img {
+    position: absolute;
+    top: 0;
+    width: 800px;
+    right: 0;
+    z-index: -10;
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas {
+    display: flex;
+    border: 4px solid oklch(37.2% 0.044 257.287);
+    border-radius: 14px;
+    max-width: 60%;
+    margin-top: 50px;
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas li {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    list-style: none;
+    text-align: center;
+    padding: 20px;
+    border-right: 3px solid oklch(37.2% 0.044 257.287);
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas li:nth-child(4) {
+    border-right: none;
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas svg {
+    font-size: 34px;
+    margin-bottom: 15px;
+    color: #4B80AD;
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas h4 {
+    text-transform: uppercase;
+    font-size: 15px;
+}
+
+.braviel-caminhoes .dispositivo-caracteristicas p {
+    font-size: 15px;
+    text-align: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.braviel-caminhoes .conectividade {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.braviel-caminhoes .conectividade h3 {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 100px;
+}
+
+.braviel-caminhoes .conectividade p {
+    text-align: center;
+    font-size: 19px;
+    margin-top: 20px;
+    width: 50%;
+}
+
+.braviel-caminhoes .beneficios-conexao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 40px;
+}
+
+.braviel-caminhoes .beneficios-conexao img {
+    width: 480px;
+    border-radius: 15px;
+}
+
+.braviel-caminhoes .beneficios-conexao ul {
+    display: flex;
+    max-width: 50%;
+    flex-wrap: wrap;
+    gap: 30px 50px;
+}
+
+.braviel-caminhoes .beneficios-conexao li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 300px;
+}
+
+.braviel-caminhoes .texto-conexao {
+    display: flex;
+    flex-direction: column;
+}
+
+.braviel-caminhoes .beneficios-conexao li svg {
+    font-size: 30px;
+    color: #4B80AD;
+}
+
+.braviel-caminhoes .texto-conexao h4 {
+    text-align: center;
+    font-size: 20px;
+}
+
+.braviel-caminhoes .texto-conexao p {
+    width: 100%;
+    font-size: 17px;
+    margin-top: 6px;
+}
+
+
+.contato {
+    padding: 100px 150px;
+}
+
+.contato .title-contatos {
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    font-size: 33px;
+}
+
+.contato h4 {
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.contato p {
+    margin-bottom: 15px;
+    max-width: 700px;
+    font-size: 19px;
+}
+
+.contato .cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 60px 0;
+}
+
+.contato .cards article {
+    background: linear-gradient(135deg,
+            #16232D,
+            #101A22);
+    color: white;
+    border-radius: 8px;
+    padding: 20px 25px;
+    width: 40%;
+    text-align: center;
+}
+
+.contato .cards h3 {
+    text-align: start;
+    font-size: 21px;
+    text-transform: uppercase;
+}
+
+.contato .card-whatsapp h3,
+.contato .card-whatsapp button {
+    color: oklch(62.7% 0.194 149.214);
+}
+
+.contato .card-email h3,
+.contato .card-email button {
+    color: oklch(54.6% 0.245 262.881);
+}
+
+.contato .cards h4 {
+    font-size: 23px;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+.contato .cards button {
+    margin-top: 14px;
+    padding: 11px 14px;
+    border: none;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.contato .texto-evite-prejuizo {
+    margin-bottom: 30px;
+    font-size: 26px;
+}
+
+
+
+.rodape {
+    background: linear-gradient(135deg,
+            #16232D 0%,
+            #0F1A22 100%);
+    border: 1px solid rgba(77, 166, 255, 0.15);
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 60px;
+}
+
+.rodape img{
+    width: 230px;
+}
+
+.rodape .texto-logo{
+    width: 300px;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.rodape .footer-lista h3{
+    border-bottom: 2px solid #4B80AD;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 17px;
+}
+
+.rodape .footer-lista ul{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.rodape .footer-lista li{
+    list-style: none;
+    font-size: 12px;
+}
+
+.rodape .footer-lista .info-contato-footer{
+    display: flex;
+    gap: 20px;
+}
+
+.rodape .footer-lista .footer-localizacao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 10px;
+}
+
+.rodape .footer-lista .footer-localizacao svg{
+    color: #4B80AD;
+}
