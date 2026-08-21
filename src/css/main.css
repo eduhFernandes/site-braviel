@@ -34,6 +34,36 @@ section {
     height: 42px;
 }
 
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.menu-toggle span {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    border-radius: 2px;
+    transition: 0.1s;
+}
+
+.menu-toggle.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 7px);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(4px, -7px);
+}
+
 .naveg-page ul {
     display: flex;
     gap: 45px;
@@ -53,7 +83,7 @@ section {
     user-select: none;
 }
 
-.pagina-inicial  {
+.pagina-inicial {
     margin-top: 80px;
 }
 
@@ -95,6 +125,8 @@ section {
 .pagina-inicial .lista-beneficios {
     display: flex;
     justify-content: center;
+    flex-wrap: wrap;
+    padding: 0 30px;
     margin-top: 25px;
     gap: 40px;
 }
@@ -194,6 +226,8 @@ section {
     margin-top: 55px;
 }
 
+.luiz {}
+
 .pagina-sobre .text-escolha {
     width: 50%;
 }
@@ -208,20 +242,21 @@ section {
     font-size: 20px;
 }
 
-.pagina-sobre .benefios-escolha {
+.pagina-sobre .beneficios-escolha {
     max-width: 50%;
 }
 
-.pagina-sobre .benefios-escolha ul {
+.pagina-sobre .beneficios-escolha ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     gap: 50px;
     max-width: 100%;
+    padding-left: 20px;
     border-left: 1px solid white;
 }
 
-.pagina-sobre .benefios-escolha li {
+.pagina-sobre .beneficios-escolha li {
     list-style: none;
     display: flex;
     align-items: top;
@@ -229,13 +264,13 @@ section {
     max-width: 240px;
 }
 
-.pagina-sobre .benefios-escolha svg {
+.pagina-sobre .beneficios-escolha svg {
     font-size: 30px;
     color: #4B80AD;
     align-self: center;
 }
 
-.pagina-sobre .benefios-escolha h3 {
+.pagina-sobre .beneficios-escolha h3 {
     font-size: 19px;
     margin-bottom: 5px;
     text-transform: uppercase;
@@ -244,7 +279,7 @@ section {
     gap: 7px;
 }
 
-.pagina-sobre .benefios-escolha p {
+.pagina-sobre .beneficios-escolha p {
     font-size: 17px;
 }
 
@@ -293,6 +328,8 @@ section {
     font-size: 30px;
     margin: 60px 0;
 }
+
+.luiz {}
 
 .projeto .entrega-sistema ul {
     display: flex;
@@ -456,7 +493,8 @@ section {
 }
 
 .projeto .grafico-explicacao img {
-    width: 42%;
+    width: 420px;
+    height: 250px;
     border-radius: 7px;
     margin: 20px;
     border: 2px solid oklch(37.2% 0.044 257.287);
@@ -487,7 +525,7 @@ section {
     width: 45%;
 }
 
-.braviel-caminhoes .texto-caminhoes p {
+.braviel-caminhoes .texto-caminhoes .explicacao-dispositivo {
     font-size: 19px;
     margin-top: 35px;
     width: 45%;
@@ -505,7 +543,7 @@ section {
     display: flex;
     border: 4px solid oklch(37.2% 0.044 257.287);
     border-radius: 14px;
-    max-width: 60%;
+    width: 60%;
     margin-top: 50px;
 }
 
@@ -569,6 +607,7 @@ section {
     justify-content: center;
     gap: 70px;
     margin-top: 40px;
+    padding: 0 70px;
 }
 
 .braviel-caminhoes .beneficios-conexao img {
@@ -578,7 +617,8 @@ section {
 
 .braviel-caminhoes .beneficios-conexao ul {
     display: flex;
-    max-width: 50%;
+    /* max-width: 50%; */
+    justify-content: center;
     flex-wrap: wrap;
     gap: 30px 50px;
 }
@@ -647,7 +687,8 @@ section {
     color: white;
     border-radius: 8px;
     padding: 20px 25px;
-    width: 40%;
+    max-width: 490px;
+    min-width: 400px;
     text-align: center;
 }
 
@@ -699,17 +740,17 @@ section {
     padding: 30px 60px;
 }
 
-.rodape img{
+.rodape img {
     width: 230px;
 }
 
-.rodape .texto-logo{
+.rodape .texto-logo {
     width: 300px;
     font-size: 11px;
     margin-top: 10px;
 }
 
-.rodape .footer-lista h3{
+.rodape .footer-lista h3 {
     border-bottom: 2px solid #4B80AD;
     padding-bottom: 10px;
     margin-bottom: 15px;
@@ -717,18 +758,18 @@ section {
     font-size: 17px;
 }
 
-.rodape .footer-lista ul{
+.rodape .footer-lista ul {
     display: flex;
     flex-direction: column;
     gap: 7px;
 }
 
-.rodape .footer-lista li{
+.rodape .footer-lista li {
     list-style: none;
     font-size: 12px;
 }
 
-.rodape .footer-lista .info-contato-footer{
+.rodape .footer-lista .info-contato-footer {
     display: flex;
     gap: 20px;
 }
@@ -741,6 +782,352 @@ section {
     gap: 10px;
 }
 
-.rodape .footer-lista .footer-localizacao svg{
+.rodape .footer-lista .footer-localizacao svg {
     color: #4B80AD;
+}
+
+.luiz {}
+
+@media (max-width: 1450px) {
+    .pagina-sobre .texto-sobre {
+        padding: 0 250px;
+        text-align: center;
+    }
+
+    .pagina-sobre .texto-sobre h2 {
+        margin-top: 0;
+        max-width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .pagina-sobre .texto-sobre p {
+        max-width: 100%;
+    }
+
+    .pagina-sobre .motivo-escolha {
+        flex-direction: column;
+        gap: 70px;
+    }
+
+    .pagina-sobre .text-escolha {
+        width: 100%;
+        text-align: center;
+        padding: 0 140px;
+    }
+
+    .pagina-sobre .beneficios-escolha {
+        max-width: 100%;
+    }
+
+    .pagina-sobre .beneficios-escolha ul {
+        max-width: 100%;
+        border-top: 1px solid white;
+        border-left: none;
+        padding-left: 0;
+        padding-top: 60px;
+    }
+
+
+
+    .projeto .descricao-projeto {
+        width: 50%;
+    }
+
+    .projeto .img-projeto {
+        margin-left: 0;
+    }
+
+    .projeto .entrega-sistema ul {
+        gap: 50px;
+        padding: 0;
+    }
+
+    .projeto .descricao-funcionamento {
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .projeto .tipo-negocio {
+        width: 280px;
+        padding-bottom: 100px;
+        height: min-content;
+    }
+
+    .projeto .grafico-explicacao {
+        gap: 20px;
+    }
+
+
+    .braviel-caminhoes .beneficios-conexao {
+        margin-top: 100px;
+    }
+
+    .braviel-caminhoes .texto-caminhoes h3 {
+        width: 512px;
+    }
+
+    .braviel-caminhoes .texto-caminhoes .explicacao-dispositivo {
+        width: 512px;
+    }
+
+    .braviel-caminhoes .dispositivo-caracteristicas {
+        width: 700px;
+    }
+
+
+
+    .contato .title-contatos {
+        text-align: center;
+        margin-bottom: 60px;
+    }
+
+    .contato h4 {
+        text-align: center;
+    }
+
+    .contato p {
+        text-align: center;
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .contato .texto-evite-prejuizo {
+        text-align: center;
+    }
+}
+
+@media (max-width: 1200px) {
+    section {
+        min-height: auto;
+    }
+
+    .pagina-sobre .texto-sobre h2 {
+        margin-top: 110px;
+    }
+
+    .pagina-sobre .visao-geral {
+        padding: 40px 0;
+    }
+
+
+    .projeto .apresentacao-projeto {
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+        gap: 70px;
+    }
+
+    .projeto .descricao-projeto {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 1000px) {
+    .pagina-sobre .texto-sobre {
+        padding: 0 100px;
+    }
+
+    .pagina-sobre .text-escolha {
+        padding: 0;
+    }
+
+    .projeto {
+        padding: 0 70px;
+    }
+
+    .projeto .aprofundamento-projeto p {
+        margin-bottom: 50px;
+        text-align: center
+    }
+
+    .projeto .grafico-explicacao {
+        flex-direction: column;
+        align-items: center;
+        gap: 50px;
+    }
+
+    .projeto .grafico-explicacao .lista-benef-grafico {
+        justify-content: center;
+    }
+
+
+
+    .braviel-caminhoes .dispositivo-caracteristicas li {
+        width: 100%;
+        border-right: none;
+        border-bottom: 3px solid oklch(37.2% 0.044 257.287);
+    }
+
+    .braviel-caminhoes .dispositivo-caracteristicas {
+        flex-wrap: wrap;
+        margin: 50px;
+        width: auto;
+    }
+
+    .braviel-caminhoes .texto-caminhoes {
+        background-image: none;
+        background-color: #192228;
+        text-align: center;
+    }
+
+    .braviel-caminhoes .texto-caminhoes h3 {
+        width: auto;
+        text-align: center;
+    }
+
+    .braviel-caminhoes .texto-caminhoes .explicacao-dispositivo {
+        width: auto;
+        text-align: center;
+    }
+
+    .braviel-caminhoes .beneficios-conexao {
+        flex-direction: column;
+        margin-top: 40px;
+    }
+
+    .contato .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 850px) {
+    header {
+        padding: 25px 40px;
+    }
+
+    .menu-toggle {
+        display: flex;
+        z-index: 1001;
+    }
+
+    .naveg-page {
+        position: fixed;
+        right: 20px;
+        top: -100%;
+        width: 220px;
+        max-width: 300px;
+        height: 53vh;
+        background: #18252F;
+        border-radius: 8px;
+        font-size: 20px;
+        transition: right 0.3s ease;
+        z-index: 1000;
+        box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .naveg-page ul {
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        text-align: center;
+        margin-top: 60px;
+    }
+
+    .naveg-page.active {
+        top: 10px;
+    }
+
+    body.menu-open::after {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .pagina-sobre .visao-geral {
+        flex-direction: column;
+        gap: 60px;
+        align-items: center;
+        padding-top: 80px;
+    }
+
+    .pagina-sobre .visao-geral article {
+        border-right: none;
+        width: 80%;
+        border-bottom: 1px solid white;
+        padding: 0 0 60px 0;
+    }
+
+    .pagina-sobre .visao-geral article:last-child {
+        border-bottom: none;
+    }
+
+    .pagina-sobre .motivo-escolha {
+        padding: 20px 60px 80px 60px;
+    }
+
+
+    .projeto .aprofundamento-projeto {
+        grid-template-areas: 
+            'descricao descricao descricao'
+            'negocio negocio negocio'
+            'grafico grafico grafico'
+        ;
+        grid-template-columns: 1fr;
+    }
+
+    .projeto .aprofundamento-projeto > * {
+        padding: 40px;
+    }
+
+    .projeto .tipo-negocio {
+        width: auto;
+    }
+
+    .contato {
+        padding: 80px;
+    }
+}
+
+@media (max-width: 670px) {
+    .pagina-inicial .texto-principal {
+        padding: 110px 20px;
+    }
+
+    .pagina-inicial .texto-principal h1{
+        font-size: 33px;
+    }
+
+    .pagina-inicial .texto-principal p{
+        font-size: 20px;
+    }
+
+    .pagina-sobre .texto-sobre {
+        padding: 0 70px;
+    }
+
+    .pagina-sobre .texto-sobre h2 {
+        font-size: 32px;
+    }
+
+    .pagina-sobre .texto-sobre p {
+        font-size: 17px;
+    }
+
+    .projeto .img-projeto {
+        width: 100%;
+    }
+
+    .braviel-caminhoes .texto-caminhoes {
+        padding: 100px 80px;
+    }
+
+    .braviel-caminhoes .texto-caminhoes h2{
+        font-size: 32px;
+    }
+
+    .braviel-caminhoes .texto-caminhoes h3{
+        font-size: 20px;
+    }
+    
+    .braviel-caminhoes .texto-caminhoes .explicacao-dispositivo{
+        font-size: 17px;
+    }
+
+    .braviel-caminhoes .beneficios-conexao img {
+        width: 100%;
+        padding: 0 20px;
+        border-radius: 15px;
+    }
 }
