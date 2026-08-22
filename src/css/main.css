@@ -1098,15 +1098,37 @@ section {
     }
 
     .pagina-sobre .texto-sobre h2 {
-        font-size: 32px;
+        font-size: 28px;
     }
 
     .pagina-sobre .texto-sobre p {
         font-size: 17px;
     }
 
+    .pagina-sobre .text-escolha h3 {
+        font-size: 26px;
+    }
+
+    .pagina-sobre .text-escolha p {
+        font-size: 18px;
+    }
+
+    .projeto .descricao-projeto h3{
+        font-size: 23px;
+    }
+
+    .projeto .descricao-projeto p{
+        font-size: 18px;
+    }
+
     .projeto .img-projeto {
         width: 100%;
+        height: auto;
+    }
+
+    .projeto .grafico-explicacao img {
+        width: 100%;
+        height: auto;
     }
 
     .braviel-caminhoes .texto-caminhoes {
@@ -1125,9 +1147,81 @@ section {
         font-size: 17px;
     }
 
+    .braviel-caminhoes .conectividade h3 {
+        padding: 0 30px;
+    }
+
+    .braviel-caminhoes .conectividade p {
+        padding: 0 30px;
+        width: 100%;
+        font-size: 17px;
+    }
+
     .braviel-caminhoes .beneficios-conexao img {
         width: 100%;
         padding: 0 20px;
         border-radius: 15px;
+    }
+
+    .braviel-caminhoes .beneficios-conexao li {
+        max-width: 100%;
+    }
+
+    
+    .contato .title-contatos {
+        font-size: 29px;
+        margin-bottom: 40px;
+    }
+
+    .contato {
+        padding: 80px 50px;
+    }
+
+    .contato h4 {
+        font-size: 20px;
+    }
+
+    .contato p {
+        font-size: 17px;
+    }
+
+    .contato .cards button {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 550px) {
+    .projeto {
+        padding: 0 20px;
+    }
+
+    .projeto .entrega-sistema h2 {
+        font-size: 27px;
+    }
+
+    .projeto .aprofundamento-projeto > * {
+        padding: 20px;
+    }
+
+    .projeto .descricao-funcionamento img {
+        width: 100%;
+    }
+
+    .braviel-caminhoes .texto-caminhoes h2 {
+        font-size: 28px;
+    }
+
+    .braviel-caminhoes .texto-caminhoes {
+        padding: 100px 30px;
+    }
+}
+
+@media (max-width: 450px) {
+    .pagina-inicial .texto-principal {
+        padding: 90px 20px;
+    }
+
+    .pagina-inicial .texto-principal h1 {
+        font-size: 30px;
     }
 }
