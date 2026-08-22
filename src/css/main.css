@@ -1163,6 +1163,10 @@ section {
         border-radius: 15px;
     }
 
+    .braviel-caminhoes .beneficios-conexao ul {
+        padding-left: 20px;
+    }
+
     .braviel-caminhoes .beneficios-conexao li {
         max-width: 100%;
     }
@@ -1223,5 +1227,38 @@ section {
 
     .pagina-inicial .texto-principal h1 {
         font-size: 30px;
+    }
+
+    .pagina-sobre .texto-sobre {
+        padding: 0 25px;
+    }
+
+    .pagina-sobre .motivo-escolha {
+        padding: 25px;
+    }
+
+    .projeto .entrega-sistema {
+        margin-top: 40px;
+    }
+
+    .braviel-caminhoes .dispositivo-caracteristicas {
+        margin: 0;
+        margin-top: 50px;
+    }
+
+    .braviel-caminhoes .beneficios-conexao {
+        padding: 0 20px;
+    }
+
+    .braviel-caminhoes .beneficios-conexao img {
+        padding: 0;
+    }
+
+    .contato {
+        padding: 80px 20px;
+    }
+
+    .contato .cards article{
+        min-width: auto;
     }
 }
