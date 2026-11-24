@@ -226,8 +226,6 @@ section {
     margin-top: 55px;
 }
 
-.luiz {}
-
 .pagina-sobre .text-escolha {
     width: 50%;
 }
@@ -328,8 +326,6 @@ section {
     font-size: 30px;
     margin: 60px 0;
 }
-
-.luiz {}
 
 .projeto .entrega-sistema ul {
     display: flex;
@@ -792,8 +788,6 @@ section {
     color: #4B80AD;
 }
 
-.luiz {}
-
 @media (max-width: 1450px) {
     .pagina-sobre .texto-sobre {
         padding: 0 250px;
@@ -1030,13 +1024,12 @@ section {
         right: 20px;
         top: -100%;
         width: 220px;
-        max-width: 300px;
         height: 53vh;
         background: #18252F;
         border-radius: 8px;
         font-size: 20px;
         transition: right 0.3s ease;
-        z-index: 1000;
+        z-index: 10;
         box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
     }
 
